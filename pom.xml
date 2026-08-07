@@ -9,7 +9,12 @@
     <artifactId>HelloWorld</artifactId>
     <version>1.0</version>
     <packaging>jar</packaging>
-
+    <distributionManagement>
+         <repository>
+             <id>nexus</id>
+             <url>http://13.233.174.166:8081/repository/maven-releases/</url>
+        </repository>
+    </distributionManagement>
     <build>
         <plugins>
 
